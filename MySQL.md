@@ -1,1 +1,1 @@
-**### Bienvenidos al curso de MySQL**
+** Bienvenidos al curso de MySQL**
